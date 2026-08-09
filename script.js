@@ -216,7 +216,7 @@ function waOpen(msg) { window.open('https://wa.me/' + WA + '?text=' + encodeURIC
 const SERVICES = [
   { icon: 'fa-pen-nib',          title: 'Design',           desc: 'Logo & graphic design with premium branding style.',                                                       img: 'download.jpg',          type: 'select',   options: ['Logo Design', 'Graphic Design'],                                     msgFn: v => `Hello Arrow Digital,\n\nI need ${v} service.\n\nPlease send price & details.` },
   { icon: 'fa-panorama',         title: 'Digital Printing',  desc: 'Creative Synthetic Banner, Flex Banner & PVC Stickers for your business branding.',                       img: 'download (1).jpg',      type: 'select',   options: ['Synthetic Banner', 'Flex Banner', 'PVC Stickers'],                  msgFn: v => `Hello Arrow Digital,\n\nI need ${v}.\n\nPlease send price & details.` },
-  { icon: 'fa-address-card',     title: 'ID Cards',          desc: 'Professional ID card printing with modern quality design.',                                               img: 'idcards.jpg',           type: 'direct',   href: `https://wa.me/${WA}?text=Hi%20I%20Need%20ID%20Cards` },
+  { icon: 'fa-address-card',     title: 'Corporate ID Cards',  desc: 'Professional Corporate ID card printing with modern quality design.',                                               img: 'idcards.jpg',           type: 'direct',   href: `https://wa.me/${WA}?text=Hi%20I%20Need%20ID%20Cards` },
   { icon: 'fa-gift',             title: 'Promotion Items',   desc: 'Customize mugs, t-shirts, caps, plates & key tags.',                                                      img: 'idcard.png',            type: 'select',   options: ['Mug', 'T-Shirt', 'Cap', 'Plate', 'Key Tag'],                       msgFn: v => `Hello Arrow Digital,\n\nI need ${v}.\n\nPlease send price & details.` },
   { icon: 'fa-calendar-days',    title: 'Calendars',         desc: 'Board Calendars, Monthly Sheet Calendars, 3-month Calendars & small calendars with custom finishing.',    img: 'Calendar.jpg',          type: 'calendar' },
   { icon: 'fa-calendar-check',   title: 'Table Calendars',   desc: '2 Colour & 4 Colour Table Calendars with custom finishing.',                                              img: 'table calender.png',    type: 'select',   options: ['2 Colour Table Calendars', '4 Colour Table Calendars'],           msgFn: v => `Hello Arrow Digital,\n\nI need ${v}.\n\nPlease send price & details.` },
@@ -358,7 +358,7 @@ if (heroLogo) {
 
 // Services list — ticker
 const ITEMS = [
-  'Logo Design', 'Business Cards', 'Banner Design', 'ID Cards',
+  'Logo Design', 'Business Cards', 'Banner Design', 'Corporate ID Cards',
   'Gift Items', 'Calendars', 'Note Books', 'Bill Books',
   'Cards Printing', 'Advertising', 'Box Packaging', 'Bag Printing',
   'Screen Printing', 'Code Handle Bags'
